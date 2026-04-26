@@ -1,2 +1,20 @@
-# DSA-with-C
-A comprehensive collection of Data Structures and Algorithms implemented in C, covering fundamental  concepts with clean and well-documented code
+# Data Structures and Algorithms in C 🚀
+
+This repository contains implementations of **DSA concepts in C** for learning and practice.
+
+## 📚 Topics
+
+* Arrays
+* Linked List
+* Stack
+* Queue
+* Sorting & Searching
+
+## 🎯 Purpose
+
+* Practice DSA
+* Improve coding skills
+* Prepare for exams
+
+⭐ Star this repo if you find it helpful!
+
